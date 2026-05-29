@@ -12,17 +12,17 @@ namespace TurboSecurityBot
 {
     public partial class MainWindow : Window
     {
-        // --- SECTION 5: Memory States ---
+       
         private string userName = null;
         private string favoriteTopic = null;
 
-        // --- SECTION 4: Context / State Tracking ---
+       
         private string currentContext = null;
 
-        // --- SECTION 2 & 3: Array Collections for Randomization ---
+        
         private readonly Dictionary<string, string[]> _responses;
 
-        // --- SECTION 6: Emotion / Sentiment Triggers ---
+     
         private readonly Dictionary<string, string> _sentimentTriggers = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
             { "worried", "It is completely normal to feel worried about online safety. Taking small habits makes you highly secure!" },
@@ -36,7 +36,7 @@ namespace TurboSecurityBot
         {
             InitializeComponent();
 
-            // Section 2 & 3: Upgraded your explicit topics to use multi-string arrays for dynamic choices
+          
             _responses = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase)
             {
                 { "Hello", new[] {
@@ -115,7 +115,7 @@ namespace TurboSecurityBot
                 return;
             }
 
-            // Section 7: Enclosing the entire response generator within defensive checks
+           
             string botReply;
             try
             {
@@ -140,7 +140,6 @@ namespace TurboSecurityBot
         {
             string rawInput = input.ToLower();
 
-            // --- SECTION 5: Extract Name and Interest Memory ---
             if (rawInput.Contains("my name is"))
             {
                 userName = input.Substring(rawInput.IndexOf("is", StringComparison.OrdinalIgnoreCase) + 2).Trim();
@@ -158,7 +157,7 @@ namespace TurboSecurityBot
                 }
             }
 
-            // --- SECTION 4: Contextual Continuations ("Tell me more") ---
+           
             string[] continuationKeywords = { "give me another tip", "explain more", "tell me more", "continue" };
             if (continuationKeywords.Any(kw => rawInput.Contains(kw)) && currentContext != null)
             {
@@ -167,7 +166,7 @@ namespace TurboSecurityBot
                 return $"Expanding contextual detail on our ongoing topic [{currentContext}]: {randomSelection}";
             }
 
-            // --- SECTION 6: Empathetic Sentiment Splice-Processing ---
+          
             foreach (var emotion in _sentimentTriggers)
             {
                 if (rawInput.Contains(emotion.Key))
@@ -199,7 +198,7 @@ namespace TurboSecurityBot
                 return "My local variable logs are blank! Tell me your name using 'My name is...' or list your topic focus preferences.";
             }
 
-            // --- SECTION 2 & 3: Match Keys and Randomize Selections ---
+          
             if (_responses.ContainsKey(input))
             {
                 currentContext = input;
