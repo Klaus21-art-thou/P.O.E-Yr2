@@ -1,0 +1,19 @@
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\bin\Debug\net8.0-windows\P.O.E Yr2 PT2.exe
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\bin\Debug\net8.0-windows\P.O.E Yr2 PT2.deps.json
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\bin\Debug\net8.0-windows\P.O.E Yr2 PT2.runtimeconfig.json
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\bin\Debug\net8.0-windows\P.O.E Yr2 PT2.dll
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\bin\Debug\net8.0-windows\P.O.E Yr2 PT2.pdb
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2_MarkupCompile.cache
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.g.resources
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.AssemblyInfo.cs
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.dll
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\refint\P.O.E Yr2 PT2.dll
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.pdb
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\P.O.E Yr2 PT2.genruntimeconfig.cache
+C:\Users\Student\source\repos\P.O.E Yr2 PT2\P.O.E Yr2 PT2\obj\Debug\net8.0-windows\ref\P.O.E Yr2 PT2.dll
